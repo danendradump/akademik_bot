@@ -1,0 +1,118 @@
+# Daftar stopword bahasa Indonesia untuk akademik_bot.
+# - Satu kata per baris, huruf kecil.
+# - Baris yang diawali '#' diabaikan.
+# - Tambah atau hapus kata sesuai kebutuhan, lalu jalankan ulang indexing.
+#
+# Sengaja TIDAK dimasukkan:
+# - Kata tanya (apa, kapan, bagaimana, berapa, siapa, dimana), karena bisa
+#   menunjukkan maksud pertanyaan.
+# - Kata negasi (tidak, bukan, belum, tanpa), karena mengubah makna kalimat.
+# - Kata waktu (sebelum, sesudah, setelah, sampai), karena sering penting
+#   untuk jadwal.
+
+# Penghubung
+yang
+dan
+atau
+serta
+tetapi
+tapi
+namun
+karena
+sehingga
+maka
+jika
+jikalau
+kalau
+bila
+agar
+supaya
+ketika
+saat
+sewaktu
+sambil
+
+# Preposisi
+di
+ke
+dari
+dalam
+pada
+untuk
+bagi
+dengan
+oleh
+tentang
+terhadap
+antara
+sebagai
+secara
+menurut
+kepada
+
+# Kata ganti
+saya
+aku
+kami
+kita
+kamu
+anda
+engkau
+dia
+ia
+mereka
+beliau
+
+# Kata bantu dan keterangan
+ada
+adalah
+ialah
+akan
+sudah
+telah
+sedang
+masih
+pernah
+bisa
+dapat
+harus
+perlu
+boleh
+juga
+pun
+lah
+kah
+saja
+hanya
+lagi
+sangat
+lebih
+paling
+cukup
+sekali
+amat
+
+# Penunjuk dan kuantor
+ini
+itu
+tersebut
+sini
+situ
+setiap
+semua
+tiap
+para
+beberapa
+banyak
+sedikit
+seluruh
+
+# Lain-lain
+yaitu
+yakni
+seperti
+misalnya
+contohnya
+kini
+kemudian
+lalu

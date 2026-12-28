@@ -1,0 +1,203 @@
+[2026-12-28T20:59:28.040464] INFO  indeks dimuat: 3 chunk
+[2026-12-28T20:59:28.110667] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T20:59:29.026554] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T20:59:34.239483] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T20:59:39.469587] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T20:59:44.742018] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T20:59:49.962578] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T20:59:55.231991] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:00:00.456277] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:00:05.705171] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:00:10.918859] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:00:16.143482] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:00:21.365438] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:00:26.583981] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:00:31.794595] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:00:37.016331] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:00:42.336765] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:00:47.577516] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:00:52.801037] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:00:58.021017] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:01:03.252445] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:01:08.476625] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:01:13.751283] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:01:19.069352] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:01:24.284068] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:01:29.493652] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:01:34.704670] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:01:39.924616] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:01:45.145083] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:01:50.357828] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:01:55.564888] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:02:00.784865] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:02:14.688139] INFO  indeks dimuat: 3 chunk
+[2026-12-28T21:02:14.700846] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T21:02:15.449519] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:02:20.664331] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:02:25.869351] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:02:31.080203] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:02:36.288817] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:02:41.507063] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:02:46.740789] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates gagal: Not Found
+[2026-12-28T21:04:01.849769] INFO  indeks dimuat: 3 chunk
+[2026-12-28T21:04:01.864830] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T21:04:56.276737] INFO  kueri dari chat 2065730358: 0 hasil
+[2026-12-28T21:05:19.796523] INFO  kueri dari chat 2065730358: 0 hasil
+[2026-12-28T21:05:35.428670] INFO  kueri dari chat 2065730358: 1 hasil
+[2026-12-28T21:10:46.461675] INFO  indeks dimuat: 3 chunk
+[2026-12-28T21:10:46.473194] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T21:11:03.483763] INFO  kueri dari chat 2065730358: 0 hasil
+[2026-12-28T21:17:57.797605] INFO  indeks dimuat: 122 chunk
+[2026-12-28T21:17:57.809462] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T21:18:12.521338] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T21:18:45.419066] INFO  kueri dari chat 2065730358: 0 hasil
+[2026-12-28T21:25:18.044882] INFO  indeks dimuat: 122 chunk
+[2026-12-28T21:25:18.056405] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T21:25:18.543147] ERROR polling gagal, mencoba lagi dalam 5 detik: TelegramException: getUpdates error: HandshakeException: Connection terminated during handshake
+[2026-12-28T21:25:47.819170] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T21:26:10.012398] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T21:30:42.519686] INFO  indeks dimuat: 122 chunk
+[2026-12-28T21:30:42.533689] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T21:31:22.530544] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T21:34:46.141708] INFO  indeks dimuat: 50 chunk
+[2026-12-28T21:34:46.152721] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T21:34:47.300348] INFO  kueri dari chat 2065730358: 0 hasil
+[2026-12-28T21:34:57.859619] INFO  kueri dari chat 2065730358: 2 hasil
+[2026-12-28T21:35:02.815703] INFO  kueri dari chat 2065730358: 1 hasil
+[2026-12-28T21:35:07.583918] INFO  kueri dari chat 2065730358: 0 hasil
+[2026-12-28T21:35:13.974624] INFO  kueri dari chat 2065730358: 1 hasil
+[2026-12-28T21:35:23.746914] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T21:40:36.987620] INFO  indeks dimuat: 50 chunk
+[2026-12-28T21:40:36.999200] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T21:40:39.458369] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T21:40:39.642155] ERROR gemini gagal (400): {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type":...
+[2026-12-28T21:42:05.427424] INFO  indeks dimuat: 50 chunk
+[2026-12-28T21:42:05.440430] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T21:42:20.211718] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T21:42:20.425845] ERROR gemini gagal (400): {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type":...
+[2026-12-28T21:42:45.945397] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T21:42:46.075425] ERROR gemini gagal (400): {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type":...
+[2026-12-28T21:51:56.807723] INFO  indeks dimuat: 50 chunk
+[2026-12-28T21:51:56.818732] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T21:52:14.325486] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T21:52:14.491937] ERROR gemini gagal (400): {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type":...
+[2026-12-28T21:52:22.451741] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T21:52:22.578965] ERROR gemini gagal (400): {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type":...
+[2026-12-28T21:52:27.927142] INFO  kueri dari chat 2065730358: 1 hasil
+[2026-12-28T21:52:28.053867] ERROR gemini gagal (400): {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type":...
+[2026-12-28T21:52:44.570607] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T21:52:44.694360] ERROR gemini gagal (400): {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type":...
+[2026-12-28T21:52:52.252227] INFO  kueri dari chat 2065730358: 2 hasil
+[2026-12-28T21:52:52.389012] ERROR gemini gagal (400): {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type":...
+[2026-12-28T21:59:01.066553] INFO  indeks dimuat: 50 chunk
+[2026-12-28T21:59:01.081552] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T21:59:37.842675] INFO  kueri dari chat 2065730358: 2 hasil
+[2026-12-28T21:59:38.010091] ERROR gemini gagal (401): {
+  "error": {
+    "code": 401,
+    "message": "API keys are not supported by this API. Expected OAuth2 access token or other authentication credentials that assert a principal. See...
+[2026-12-28T21:59:43.394461] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T21:59:43.519081] ERROR gemini gagal (401): {
+  "error": {
+    "code": 401,
+    "message": "API keys are not supported by this API. Expected OAuth2 access token or other authentication credentials that assert a principal. See...
+[2026-12-28T22:10:04.908372] INFO  indeks dimuat: 50 chunk
+[2026-12-28T22:10:04.932377] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T22:10:29.637908] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T22:10:29.818911] ERROR gemini gagal (400): {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type":...
+[2026-12-28T22:10:33.232894] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T22:10:33.364991] ERROR gemini gagal (400): {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type":...
+[2026-12-28T22:10:42.895712] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T22:10:43.022554] ERROR gemini gagal (400): {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type":...
+[2026-12-28T22:10:49.797233] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T22:10:49.954125] ERROR gemini gagal (400): {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type":...
+[2026-12-28T22:23:14.832998] INFO  indeks dimuat: 50 chunk
+[2026-12-28T22:23:14.845996] INFO  bot berjalan. Tekan Ctrl+C untuk berhenti.
+[2026-12-28T22:23:46.812793] INFO  kueri dari chat 2065730358: 3 hasil
+[2026-12-28T22:23:51.929983] INFO  kueri dari chat 2065730358: 0 hasil
+[2026-12-28T22:23:58.099034] INFO  kueri dari chat 2065730358: 1 hasil
+[2026-12-28T22:24:01.767933] INFO  kueri dari chat 2065730358: 2 hasil

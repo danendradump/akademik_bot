@@ -1,0 +1,15 @@
+name: akademik_bot
+description: Prototipe chatbot informasi akademik berbasis Telegram (TF-IDF dan cosine similarity).
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  dotenv: ^4.2.0
+  http: ^1.2.0
+  html: ^0.15.4
+
+dev_dependencies:
+  test: ^1.25.0

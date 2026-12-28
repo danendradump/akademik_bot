@@ -1,0 +1,33 @@
+[2026-12-28T22:22:23.548469] Mulai reindex
+[2026-12-28T22:23:12.723255] diindeks: data/raw\pedoman_contoh.md menjadi 3 chunk
+[2026-12-28T22:23:12.725129] diindeks: amikompurwokerto.ac.id/ menjadi 8 chunk
+[2026-12-28T22:23:12.725129] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.726195] diindeks: amikompurwokerto.ac.id/arsip/info_kampus menjadi 9 chunk
+[2026-12-28T22:23:12.727130] diindeks: amikompurwokerto.ac.id/arsip/info_karir menjadi 9 chunk
+[2026-12-28T22:23:12.730129] diindeks: amikompurwokerto.ac.id/profil/fasilitas menjadi 4 chunk
+[2026-12-28T22:23:12.731189] diindeks: amikompurwokerto.ac.id/download_dokumen/fakultas-ilmu-kesehatan menjadi 1 chunk
+[2026-12-28T22:23:12.734134] diindeks: amikompurwokerto.ac.id/profil/sambutan_ketua menjadi 1 chunk
+[2026-12-28T22:23:12.739134] diindeks: amikompurwokerto.ac.id/profil/sejarah menjadi 2 chunk
+[2026-12-28T22:23:12.742133] diindeks: amikompurwokerto.ac.id/profil/makna_lambang menjadi 1 chunk
+[2026-12-28T22:23:12.743137] diindeks: amikompurwokerto.ac.id/profil/himne_amikom menjadi 1 chunk
+[2026-12-28T22:23:12.744136] diindeks: amikompurwokerto.ac.id/profil/struktur_organisasi_univ menjadi 1 chunk
+[2026-12-28T22:23:12.745136] diindeks: amikompurwokerto.ac.id/direktorat/akademik menjadi 1 chunk
+[2026-12-28T22:23:12.747137] diindeks: amikompurwokerto.ac.id/direktorat/non_akademik menjadi 1 chunk
+[2026-12-28T22:23:12.750133] diindeks: amikompurwokerto.ac.id/fakultas/01 menjadi 2 chunk
+[2026-12-28T22:23:12.753135] diindeks: amikompurwokerto.ac.id/fakultas/02 menjadi 2 chunk
+[2026-12-28T22:23:12.756135] diindeks: amikompurwokerto.ac.id/fakultas/03 menjadi 2 chunk
+[2026-12-28T22:23:12.758133] diindeks: amikompurwokerto.ac.id/lembaga/LPPM menjadi 1 chunk
+[2026-12-28T22:23:12.759130] diindeks: amikompurwokerto.ac.id/lembaga/LPM menjadi 1 chunk
+[2026-12-28T22:23:12.760134] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.760134] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.760134] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.761135] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.761135] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.762138] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.762138] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.763133] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.763133] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.763133] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.764133] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.764133] disaring: amikompurwokerto.ac.id/arsip/berita (pengumuman/berita tanpa berlaku_sampai dianggap sudah lama)
+[2026-12-28T22:23:12.800130] Indeks disimpan ke data/index/index.json: 50 chunk, 960 term

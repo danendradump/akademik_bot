@@ -1,0 +1,12 @@
+{
+  "herregistrasi": ["herreg", "daftar ulang", "registrasi ulang"],
+  "ipk": ["indeks prestasi kumulatif"],
+  "ips": ["indeks prestasi semester"],
+  "krs": ["kartu rencana studi"],
+  "khs": ["kartu hasil studi"],
+  "ukt": ["uang kuliah tunggal"],
+  "sks": ["satuan kredit semester"],
+  "dpa": ["dosen pembimbing akademik", "dosen pembimbing"],
+  "baak": ["biro administrasi akademik"],
+  "sia": ["sistem informasi akademik"]
+}
